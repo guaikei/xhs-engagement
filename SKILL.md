@@ -6,6 +6,11 @@ name: xhs-engagement
 description: "小红薯互动数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红薯互动数据｜关键词搜索·点赞评论·收藏分享·互动指标"
+display_name_en: "Xiaohongshu Engagement"
+description_zh: "小红薯笔记互动公开数据（只读）：笔记与评论的点赞数、评论数、收藏数、分享数及粉丝获赞收藏等互动指标，关键词搜笔记，为互动指标数据整理提供结构化 JSON 数据"
+description_en: "Read-only Xiaohongshu engagement data: keyword note search plus note details, comment threads and creator posts with likes, comments, saves, shares, and follower/like/collection stats as structured JSON. No login, no posting; up to 10,000 rows per request."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
